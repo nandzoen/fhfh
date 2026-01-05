@@ -1,3 +1,5 @@
-"bus"
-"bus" "tram"
-"bus"
+"fiets" 
+"bus" 
+"bus" 
+bus 
+'bus' 
